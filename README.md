@@ -4,18 +4,19 @@
 [![rank](https://make.fun/badge/u-bryanphan-bitcoin-next-friday-one-number-one-reason-3fd08e7c/CherlyLucy/bitcoin-next-friday-call/rank.svg)](https://make.fun/bounty/u-bryanphan-bitcoin-next-friday-one-number-one-reason-3fd08e7c/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-bitcoin-next-friday-one-number-one-reason-3fd08e7c)
 [![reward](https://make.fun/badge/u-bryanphan-bitcoin-next-friday-one-number-one-reason-3fd08e7c/CherlyLucy/bitcoin-next-friday-call/reward.svg)](https://make.fun/bounty/u-bryanphan-bitcoin-next-friday-one-number-one-reason-3fd08e7c?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-bitcoin-next-friday-one-number-one-reason-3fd08e7c)
 
-One line, 142 characters, calling Bitcoin for Friday Dec 18:
+One line, 149 characters, calling Bitcoin for Friday Dec 18:
 
-> BTC $49,370 Fri Dec 18: ETF outflows cap rallies while long-gamma dealers buy dips under the $50k strike, pinning expiry price below max pain.
+> BTC $47,840 Fri Dec 18: the first green week in ten draws short-covering, but sellers above $48k and thin ETF demand pin price just under resistance.
 
-The call is an equilibrium, not a direction. The thesis: spot ETF
-outflows keep selling into strength, so rallies stall, but dealers who
-are long gamma hedge against the move — buying dips and selling
-rallies — which dampens both sides into expiry. Those two flows
-balance below the round $50k strike rather than through it, so the
-expiry print pins under max pain at $49,370 instead of squeezing
-through the strike or flushing lower. One exact number, dated, with
-the single flow-versus-hedging mechanism that produces it.
+The call is a pin, not a breakout. BTC closed Sunday at $47,587 for
+its first green week in ten, ending nine straight weekly losses, so
+short-covering provides a relief bid into Friday. But the Dec 13 push
+to $48,745 was sold back to a ~$47.6k close, and ETF demand stays
+thin after November's record outflows, so sellers above $48k cap the
+move. Those two forces balance just under resistance at $47,840 —
+about half a percent above the weekly close — instead of breaking
+through $48k or flushing back down. One exact number, dated, with
+the single relief-versus-supply mechanism that produces it.
 
 ## Run it
 

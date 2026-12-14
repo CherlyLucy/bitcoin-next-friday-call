@@ -1,16 +1,19 @@
 // Bitcoin Next Friday: One Number, One Reason
 // One exact USD call for Friday Dec 18, 2026, with the single
-// market mechanism behind it: two opposing flows reach balance
-// below the $50k strike. ETF outflows sell into strength, while
-// dealers who are long gamma hedge the other way and buy dips,
-// so expiry pins under max pain instead of breaking through it.
+// market mechanism behind it: a relief bid meets a supply cap.
+// BTC just closed its first green week in ten ($47,587 on Sunday,
+// ending nine straight weekly losses), so short-covering lifts
+// price into Friday; but the Dec 13 push to $48,745 was sold back
+// to a ~$47.6k close and ETF demand stays thin after November's
+// record outflows, so sellers above $48k pin the print just under
+// resistance instead of letting it break through.
 // The harness gate allows 1-160 characters in /output/entry.txt.
 
 import { mkdirSync, writeFileSync } from "node:fs";
 import { dirname } from "node:path";
 
 const LINE =
-  "BTC $49,370 Fri Dec 18: ETF outflows cap rallies while long-gamma dealers buy dips under the $50k strike, pinning expiry price below max pain.";
+  "BTC $47,840 Fri Dec 18: the first green week in ten draws short-covering, but sellers above $48k and thin ETF demand pin price just under resistance.";
 
 function validate(line: string): void {
   const chars = [...line].length;
